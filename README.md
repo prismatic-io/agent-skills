@@ -3,7 +3,7 @@
   <h1>Prismatic Agent Skills</h1>
 </div>
 
-Reusable skills for AI agents working with [Prismatic](https://prismatic.io/), covering platform operations, custom connectors, code-native integrations, migrations, and embedded experiences. Each skill is independently installable and uses the [Agent Skills format](https://agentskills.io/specification).
+Skills that help AI coding assistants work with [Prismatic](https://prismatic.io/docs/): build connectors and integrations, migrate existing ones, embed Prismatic in your app, and troubleshoot your environment. Each skill can be installed on its own and uses the [Agent Skills format](https://agentskills.io/specification).
 
 [![skills.sh](https://skills.sh/b/prismatic-io/agent-skills)](https://skills.sh/prismatic-io/agent-skills)
 
@@ -11,60 +11,49 @@ Reusable skills for AI agents working with [Prismatic](https://prismatic.io/), c
 
 | Skill | Purpose |
 | --- | --- |
-| [orby](skills/orby/SKILL.md) | Explore, operate, and troubleshoot Prismatic environments, and coordinate end-to-end platform outcomes. |
-| [prismatic-components](skills/prismatic-components/SKILL.md) | Build and update custom connectors for Prismatic low-code integrations. |
-| [prismatic-integrations](skills/prismatic-integrations/SKILL.md) | Build and update Prismatic Code Native Integrations, then verify them through local checks and authorized platform execution. |
-| [prismatic-migrate](skills/prismatic-migrate/SKILL.md) | Port vendor workflows or bespoke integration code to Prismatic using source evidence and behavioral verification. |
-| [prismatic-embedded](skills/prismatic-embedded/SKILL.md) | Embed Prismatic's marketplace and other screens in a web app, with backend-signed embedded-user tokens and the embedded SDK. |
+| [orby](skills/orby/SKILL.md) | Explore, operate, and troubleshoot Prismatic environments, and coordinate end-to-end platform work. |
+| [prismatic-components](skills/prismatic-components/SKILL.md) | Build and update custom connectors for use in low-code integrations. |
+| [prismatic-integrations](skills/prismatic-integrations/SKILL.md) | Build and update code-native integrations, then verify them with local checks and test runs in Prismatic. |
+| [prismatic-migrate](skills/prismatic-migrate/SKILL.md) | Move existing integrations to Prismatic from vendor exports, workflow projects, or custom code. |
+| [prismatic-embedded](skills/prismatic-embedded/SKILL.md) | Embed Prismatic's marketplace and other screens in a web app, using the embedded SDK and tokens signed by your backend. |
 
 ## Installation
 
-With Node.js and npm installed, choose skills and your agent interactively:
+To use the skills, you need Node.js, npm, and the [Prism CLI](https://prismatic.io/docs/cli/) v11 or later, logged in to your Prismatic account. See the [full prerequisites](https://prismatic.io/docs/agent-skills/#prerequisites).
+
+Choose skills and your agent interactively:
 
 ```sh
 npx skills add prismatic-io/agent-skills
 ```
 
-Run `npx skills update` to update installed skills.
-See the [skills CLI](https://github.com/vercel-labs/skills) for installation options.
+Run `npx skills update` to update installed skills. See the [skills CLI](https://github.com/vercel-labs/skills) for other installation options.
+
+Then describe what you want to do, and your assistant can select the relevant skill:
+
+```text
+Show me the last 10 failed executions in Prismatic and help me understand what went wrong.
+```
+
+## Documentation
+
+- [Prismatic agent skills](https://prismatic.io/docs/agent-skills/): supported assistants, prerequisites, and what each skill does
+- [Custom connectors](https://prismatic.io/docs/custom-connectors/)
+- [Code-native integrations](https://prismatic.io/docs/integrations/code-native/)
+- [Embedding Prismatic](https://prismatic.io/docs/embed/)
+- [Documentation for LLMs](https://prismatic.io/docs/ai/prismatic-docs/): `llms.txt` and Markdown copies of every docs page
+
+## Related repositories
+
+- [spectral](https://github.com/prismatic-io/spectral): TypeScript SDK for connectors and code-native integrations
+- [prism](https://github.com/prismatic-io/prism): the Prism CLI, which the skills use to work with Prismatic
+- [embedded](https://github.com/prismatic-io/embedded): SDK for embedding Prismatic in your app
+- [examples](https://github.com/prismatic-io/examples): example connectors, integrations, and scripts
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development, evaluations, and releases.
 
-## What is Prismatic?
-
-Prismatic is the leading embedded iPaaS, enabling B2B SaaS teams to ship product integrations faster and with less dev time. The only embedded iPaaS that empowers both developers and non-developers with tools for the complete integration lifecycle, Prismatic includes low-code and code-native building options, deployment and management tooling, and self-serve customer tools.
-
-Prismatic's unparalleled versatility lets teams deliver any integration from simple to complex in one powerful platform. SaaS companies worldwide, from startups to Fortune 500s, trust Prismatic to help connect their products to the other products their customers use.
-
-With Prismatic, you can:
-
-- Build [integrations](https://prismatic.io/docs/integrations/) using our [intuitive low-code designer](https://prismatic.io/docs/integrations/low-code-integration-designer/) or [code-native](https://prismatic.io/docs/integrations/code-native/) approach in your preferred IDE
-- Leverage pre-built [connectors](https://prismatic.io/docs/components/) for common integration tasks, or develop custom connectors using our TypeScript SDK
-- Embed a native [integration marketplace](https://prismatic.io/docs/embed/) in your product for customer self-service
-- Configure and deploy customer-specific integration instances with powerful configuration tools
-- Support customers efficiently with comprehensive [logging, monitoring, and alerting](https://prismatic.io/docs/monitor-instances/)
-- Run integrations in a secure, scalable infrastructure designed for B2B SaaS
-- Customize the platform to fit your product, industry, and development workflows
-
-## Who uses Prismatic?
-
-Prismatic is built for B2B software companies that need to provide integrations to their customers. Whether you're a growing SaaS startup or an established enterprise, Prismatic's platform scales with your integration needs.
-
-Our platform is particularly powerful for teams serving specialized vertical markets. We provide the flexibility and tools to build exactly the integrations your customers need, regardless of the systems you're connecting to or how unique your integration requirements may be.
-
-## What kind of integrations can you build using Prismatic?
-
-Prismatic supports integrations of any complexity - from simple data syncs to sophisticated, industry-specific solutions. Teams use it to build integrations between any type of system, whether modern SaaS or legacy with standard or custom protocols. Here are some example use cases:
-
-- Connect your product with customers' ERPs, CRMs, and other business systems
-- Process data from multiple sources with customer-specific transformation requirements
-- Automate workflows with customizable triggers, actions, and schedules
-- Handle complex authentication flows and data mapping scenarios
-
-For information on the Prismatic platform, check out our [website](https://prismatic.io/) and [docs](https://prismatic.io/docs/).
-
 ## License
 
-This repository is MIT licensed.
+This repository is [MIT licensed](LICENSE).
