@@ -3,7 +3,7 @@
   <h1>Prismatic Agent Skills</h1>
 </div>
 
-Skills that help AI coding assistants work with [Prismatic](https://prismatic.io/docs/): build connectors and integrations, migrate existing ones, embed Prismatic in your app, and troubleshoot your environment. Each skill can be installed on its own and uses the [Agent Skills format](https://agentskills.io/specification).
+These skills help AI coding assistants work with [Prismatic](https://prismatic.io/docs/). Use them to build connectors and integrations, migrate existing integrations to Prismatic, embed Prismatic in your app, and troubleshoot your environment. You can install each skill on its own, and all of them use the [Agent Skills format](https://agentskills.io/specification).
 
 [![skills.sh](https://skills.sh/b/prismatic-io/agent-skills)](https://skills.sh/prismatic-io/agent-skills)
 
@@ -11,7 +11,7 @@ Skills that help AI coding assistants work with [Prismatic](https://prismatic.io
 
 | Skill | Purpose |
 | --- | --- |
-| [orby](skills/orby/SKILL.md) | Explore, operate, and troubleshoot Prismatic environments, and coordinate end-to-end platform work. |
+| [orby](skills/orby/SKILL.md) | Explore, operate, and troubleshoot Prismatic environments, and coordinate tasks that involve the other skills. |
 | [prismatic-components](skills/prismatic-components/SKILL.md) | Build and update custom connectors for use in low-code integrations. |
 | [prismatic-integrations](skills/prismatic-integrations/SKILL.md) | Build and update code-native integrations, then verify them with local checks and test runs in Prismatic. |
 | [prismatic-migrate](skills/prismatic-migrate/SKILL.md) | Move existing integrations to Prismatic from vendor exports, workflow projects, or custom code. |
@@ -21,19 +21,19 @@ Skills that help AI coding assistants work with [Prismatic](https://prismatic.io
 
 To use the skills, you need Node.js, npm, and the [Prism CLI](https://prismatic.io/docs/cli/) v11 or later, logged in to your Prismatic account. See the [full prerequisites](https://prismatic.io/docs/agent-skills/#prerequisites).
 
-Choose skills and your agent interactively:
+Run this command, then choose the skills you want and the assistant you use:
 
 ```sh
 npx skills add prismatic-io/agent-skills
 ```
 
-Run `npx skills update` to update installed skills. See the [skills CLI](https://github.com/vercel-labs/skills) for other installation options.
-
-Then describe what you want to do, and your assistant can select the relevant skill:
+Once the skills are installed, describe what you want to do, and your assistant can select the relevant skill. For example:
 
 ```text
 Show me the last 10 failed executions in Prismatic and help me understand what went wrong.
 ```
+
+Run `npx skills update` to update installed skills. See the [skills CLI](https://github.com/vercel-labs/skills) for other installation options.
 
 ## Documentation
 
